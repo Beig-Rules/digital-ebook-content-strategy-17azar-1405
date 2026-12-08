@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کتاب استراتژی محتوا | فروش محصول دیجیتال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F4F2;
+      --surface: #FFFFFF;
+      --text: #0A0A0A;
+      --muted: #6B6B6B;
+      --stroke: #E2E2E0;
+      --inverse: #0A0A0A;
+      --on-inverse: #F4F4F2;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: Vazirmatn, Tahoma, system-ui, sans-serif; background: var(--bg); color: var(--text); margin: 0; line-height: 1.7; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    header { padding: 5rem 0 3rem; text-align: center; }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; margin: 0 0 1rem; letter-spacing: -0.02em; }
+    .subtitle { font-size: 1.25rem; color: var(--muted); max-width: 600px; margin: 0 auto 2rem; }
+    .cta { display: inline-block; background: var(--inverse); color: var(--on-inverse); padding: 1rem 2.5rem; text-decoration: none; font-weight: 700; border-radius: 4px; transition: opacity 0.15s; }
+    .cta:hover { opacity: 0.85; }
+    section { padding: 4rem 0; border-top: 1px solid var(--stroke); }
+    h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--surface); border: 1px solid var(--stroke); padding: 1.5rem; border-radius: 6px; }
+    .card h3 { margin-top: 0; }
+    .price { font-size: 2.5rem; font-weight: 800; margin: 1rem 0; }
+    .price span { font-size: 1rem; font-weight: 500; color: var(--muted); }
+    footer { padding: 2rem 0; text-align: center; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--stroke); }
+    @media (max-width: 600px) { header { padding: 3rem 0; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>استراتژی محتوا برای کسب‌وکارهای ایرانی</h1>
+      <p class="subtitle">کتاب الکترونیکی ۱۲۰ صفحه‌ای عملی برای ساخت محتوای ارزشمند، جذب مشتری و رشد برند با رویکرد محلی.</p>
+      <a href="#buy" class="cta">خرید فوری — ۲۹۰٬۰۰۰ تومان</a>
+    </header>
+
+    <section>
+      <h2>چه چیزی داخل کتاب است؟</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>استراتژی محتوا</h3>
+          <p>نقشه راه کامل از تحقیق مخاطب تا تقویم انتشار و توزیع در شبکه‌های اجتماعی ایرانی.</p>
+        </div>
+        <div class="card">
+          <h3>قالب‌های آماده</h3>
+          <p>۱۵ قالب محتوا برای اینستاگرام، لینکدین، بلاگ و ایمیل — قابل تنظیم برای برند شما.</p>
+        </div>
+        <div class="card">
+          <h3>مطالعه موردی محلی</h3>
+          <p>تحلیل ۸ کسب‌وکار موفق ایرانی و درس‌های قابل استفاده برای رشد محتوایی.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy">
+      <h2>خرید و دانلود فوری</h2>
+      <div class="card" style="max-width: 480px; margin: 0 auto; text-align: center;">
+        <div class="price">۲۹۰٬۰۰۰ <span>تومان</span></div>
+        <p>دسترسی مادام‌العمر به فایل PDF + به‌روزرسانی‌های رایگان</p>
+        <a href="#" class="cta" onclick="alert('لینک پرداخت به زودی فعال می‌شود. ایمیل خود را ثبت کنید.'); return false;">پرداخت امن</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© ۱۴۰۵ — استودیو محتوا. تمامی حقوق محفوظ است.</p>
+    </footer>
+  </div>
+</body>
+</html>
